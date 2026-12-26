@@ -1,0 +1,136 @@
+.gchat-container {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  width: 340px;
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(15, 20, 30, 0.78);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  z-index: 9999;
+}
+
+.gchat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gchat-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.gchat-tabs button {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  padding: 4px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.gchat-tabs button.active {
+  background: rgba(59, 130, 246, 0.35);
+  color: #fff;
+  font-weight: 600;
+}
+
+.gchat-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dot.online {
+  background: #22c55e;
+}
+
+.dot.offline {
+  background: #ef4444;
+}
+
+.gchat-min-btn,
+.gchat-toggle-btn {
+  background: rgba(15, 20, 30, 0.85);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 4px 10px;
+}
+
+.gchat-toggle-btn {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  z-index: 9999;
+}
+
+.gchat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gchat-msg {
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.gchat-msg-system {
+  color: #facc15;
+  font-size: 12px;
+}
+
+.gchat-sender {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.gchat-form {
+  display: flex;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gchat-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 8px;
+  outline: none;
+  font-size: 13px;
+}
+
+.gchat-form button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0 14px;
+  cursor: pointer;
+  border-bottom-right-radius: 7px;
+  font-weight: 500;
+}
+
+.gchat-form button:hover {
+  background: #1d4ed8;
+}

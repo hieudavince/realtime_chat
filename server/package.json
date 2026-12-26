@@ -1,0 +1,17 @@
+{
+  "name": "game-chat-server",
+  "version": "1.0.0",
+  "description": "Realtime chat server cho game sử dụng Socket.IO",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
